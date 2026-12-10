@@ -7,7 +7,7 @@ Use it to test how your application, control code, and observability tooling res
 ## Behavior
 
 - **Initialization succeeds.** The component constructs without error and comes up healthy.
-- **Every functional API call fails.** `Open`, `Grab`, `IsHoldingSomething`, `Stop`, `DoCommand`, `IsMoving`, `Geometries`, `Kinematics`, `CurrentInputs`, and `GoToInputs` all return a descriptive error.
+- **Every functional API call fails.** `Open`, `Grab`, `SetPercentOpen`, `PercentOpen`, `Properties`, `IsHoldingSomething`, `Stop`, `DoCommand`, `IsMoving`, `Geometries`, `Kinematics`, `CurrentInputs`, and `GoToInputs` all return a descriptive error.
 - **`Close` succeeds.** The resource cleans up normally so it can be reconfigured or removed.
 
 ## Configuration

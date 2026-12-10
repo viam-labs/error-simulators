@@ -109,6 +109,21 @@ func (s *everythingErrorsErrorGripper) Grab(ctx context.Context, extra map[strin
 	return false, fmt.Errorf("the Grab operation on the everything-errors error-gripper component could not be completed because this method has not yet been implemented; the gripper did not attempt to close on or secure any object and therefore cannot report whether something was successfully grabbed, so please implement the Grab method before attempting to command this gripper to grab")
 }
 
+// SetPercentOpen moves the gripper to a normalized opening, where 0.0 is closed and 1.0 is open.
+func (s *everythingErrorsErrorGripper) SetPercentOpen(ctx context.Context, percentOpen float64, extra map[string]interface{}) error {
+	return fmt.Errorf("the SetPercentOpen operation on the everything-errors error-gripper component could not be completed because this method has not yet been implemented; the gripper was unable to move to the requested opening and no motion was performed, so please implement the SetPercentOpen method before attempting to command this gripper to a partial opening")
+}
+
+// PercentOpen returns the measured opening of the gripper, where 0.0 is closed and 1.0 is open.
+func (s *everythingErrorsErrorGripper) PercentOpen(ctx context.Context, extra map[string]interface{}) (float64, error) {
+	return 0, fmt.Errorf("the PercentOpen operation on the everything-errors error-gripper component could not be completed because this method has not yet been implemented; the gripper was unable to determine or report how far open it is, so the returned value should not be trusted, and please implement the PercentOpen method before relying on this value")
+}
+
+// Properties returns the capabilities of the gripper.
+func (s *everythingErrorsErrorGripper) Properties(ctx context.Context, extra map[string]interface{}) (gripper.Properties, error) {
+	return gripper.Properties{}, fmt.Errorf("the Properties operation on the everything-errors error-gripper component could not be completed because this method has not yet been implemented; the gripper was unable to report its capabilities, so the returned properties should not be trusted, and please implement the Properties method before relying on them")
+}
+
 // IsHoldingSomething returns whether the gripper is currently holding onto an object.
 func (s *everythingErrorsErrorGripper) IsHoldingSomething(ctx context.Context, extra map[string]interface{}) (gripper.HoldingStatus, error) {
 	var holdingStatusRetVal gripper.HoldingStatus
