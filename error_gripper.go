@@ -116,6 +116,18 @@ func (s *everythingErrorsErrorGripper) IsHoldingSomething(ctx context.Context, e
 	return holdingStatusRetVal, fmt.Errorf("the IsHoldingSomething operation on the everything-errors error-gripper component could not be completed because this method has not yet been implemented; the gripper was unable to determine or report whether it is currently holding onto an object, so the returned holding status should not be trusted, and please implement the IsHoldingSomething method before relying on this status")
 }
 
+func (s *everythingErrorsErrorGripper) SetPercentOpen(ctx context.Context, percentOpen float64, extra map[string]interface{}) error {
+	return fmt.Errorf("not implemented")
+}
+
+func (s *everythingErrorsErrorGripper) PercentOpen(ctx context.Context, extra map[string]interface{}) (float64, error) {
+	return 0, fmt.Errorf("not implemented")
+}
+
+func (s *everythingErrorsErrorGripper) Properties(ctx context.Context, extra map[string]interface{}) (gripper.Properties, error) {
+	return gripper.Properties{}, fmt.Errorf("not implemented")
+}
+
 func (s *everythingErrorsErrorGripper) Stop(ctx context.Context, extra map[string]interface{}) error {
 	return fmt.Errorf("not implemented")
 }
